@@ -1,0 +1,377 @@
+@charset "UTF-8";
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+/* =========================
+    VARIABLES - STRUTTA
+   ========================= */
+/* =========================
+    CORES
+========================= */
+/* =========================
+    TIPOGRAFIA
+========================= */
+/* Tamanhos de fonte (opcional, mas profissional) */
+/* =========================
+    ESPAÇAMENTOS
+========================= */
+/* =========================
+    BORDAS / RADIUS
+========================= */
+/* =========================
+    SOMBRAS
+========================= */
+/* =========================
+    LAYOUT
+========================= */
+/* =========================
+    TRANSIÇÕES
+========================= */
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6ff;
+  color: #2c2c2c;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+a {
+  transition: all 0.3s ease;
+}
+
+.header {
+  background-color: #1f3c88;
+  padding: 16px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.header .logo {
+  color: white;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.header .nav {
+  display: flex;
+  gap: 32px;
+}
+.header .nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+.header .nav a:hover {
+  color: #f5a623;
+}
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+.footer {
+  background-color: #1f3c88;
+  color: white;
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 64px;
+}
+
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+.button {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #1f3c88;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+.card {
+  background-color: white;
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+.card h4 {
+  margin-bottom: 8px;
+  color: #1f3c88;
+}
+.card p {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+.contact {
+  padding: 64px 0;
+  background-color: white;
+}
+.contact h3 {
+  text-align: center;
+  margin-bottom: 32px;
+  color: #1f3c88;
+  font-size: 1.8rem;
+}
+.contact form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact input,
+.contact textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+.contact input:focus,
+.contact textarea:focus {
+  outline: none;
+  border-color: #1f3c88;
+}
+.contact textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+/* =========================
+   HOME PAGE - STRUTTA
+   ========================= */
+.hero {
+  padding: 64px 0;
+  background: linear-gradient(135deg, #f4f6ff 0%, white 100%);
+}
+.hero h2 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+  color: #1f3c88;
+}
+.hero p {
+  font-size: 1.1rem;
+  color: #6b7280;
+  max-width: 600px;
+}
+
+/* =========================
+    SERVICES SECTION
+   ========================= */
+.services {
+  padding: 64px 0;
+  background-color: #f4f6ff;
+}
+.services h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 32px;
+  color: #1f3c88;
+}
+.services .services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 32px;
+}
+
+/* ==============================
+    @use 'sass:color';
+ORÇAMENTO
+============================== */
+.orcamento {
+  padding: 6rem 0;
+  background: #f5f6fa;
+}
+.orcamento .orcamento-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+@media (max-width: 900px) {
+  .orcamento .orcamento-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* BLOCO INSTITUCIONAL */
+.orcamento-info h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1.5rem;
+}
+.orcamento-info p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+.orcamento-info ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+.orcamento-info ul li {
+  position: relative;
+  padding-left: 1.8rem;
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+  color: #333;
+}
+.orcamento-info ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #2ecc71;
+  font-size: 0.9rem;
+}
+.orcamento-info span {
+  display: block;
+  font-weight: 600;
+  color: #222;
+}
+
+/* FORMULÁRIO */
+.orcamento-box {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.orcamento-box h3 {
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+}
+
+.orcamento-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.orcamento-form .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.orcamento-form .form-grid input:nth-child(3) {
+  grid-column: span 2;
+}
+@media (max-width: 600px) {
+  .orcamento-form .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .orcamento-form .form-grid input:nth-child(3) {
+    grid-column: span 1;
+  }
+}
+.orcamento-form input,
+.orcamento-form textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+.orcamento-form input:focus,
+.orcamento-form textarea:focus {
+  outline: none;
+  border-color: #2ecc71;
+  box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.15);
+}
+.orcamento-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+.orcamento-form .button {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #2ecc71;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.orcamento-form .button:hover {
+  background: rgb(39.4312, 174.8688, 96.8636);
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVO EXTRA */
+@media (max-width: 500px) {
+  .orcamento {
+    padding: 4rem 0;
+  }
+  .orcamento-box {
+    padding: 2rem;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

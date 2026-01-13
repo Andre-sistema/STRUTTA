@@ -1,0 +1,9 @@
+@use '../abstracts/variables' as v;
+
+.footer {
+  background-color: v.$color-primary;
+  color: white;
+  text-align: center;
+  padding: v.$spacing-md 0;
+  margin-top: v.$spacing-xl;
+}

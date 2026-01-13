@@ -1,0 +1,44 @@
+@use '../abstracts/variables' as v;
+
+/* =========================
+   HOME PAGE - STRUTTA
+   ========================= */
+
+.hero {
+  padding: v.$spacing-xl 0;
+  background: linear-gradient(135deg, v.$color-secondary 0%, white 100%);
+
+  h2 {
+    font-size: 2.4rem;
+    margin-bottom: v.$spacing-md;
+    color: v.$color-primary;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: v.$color-muted;
+    max-width: 600px;
+  }
+}
+
+/* =========================
+    SERVICES SECTION
+   ========================= */
+
+.services {
+  padding: v.$spacing-xl 0;
+  background-color: v.$color-secondary;
+
+  h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: v.$spacing-lg;
+    color: v.$color-primary;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: v.$spacing-lg;
+  }
+}

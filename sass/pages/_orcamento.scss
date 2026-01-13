@@ -1,0 +1,159 @@
+@use 'sass:color';
+
+/* ==============================
+    @use 'sass:color';
+ORÇAMENTO
+============================== */
+
+.orcamento {
+  padding: 6rem 0;
+  background: #f5f6fa;
+
+  .orcamento-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+
+    @media (max-width: 900px) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+/* BLOCO INSTITUCIONAL */
+.orcamento-info {
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 1.5rem;
+  }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 1.5rem;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+
+    li {
+      position: relative;
+      padding-left: 1.8rem;
+      margin-bottom: 0.8rem;
+      font-weight: 500;
+      color: #333;
+
+      &::before {
+        content: '✔';
+        position: absolute;
+        left: 0;
+        color: #2ecc71;
+        font-size: 0.9rem;
+      }
+    }
+  }
+
+  span {
+    display: block;
+    font-weight: 600;
+    color: #222;
+  }
+}
+
+/* FORMULÁRIO */
+.orcamento-box {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  h3 {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    color: #111;
+    text-align: center;
+  }
+}
+
+.orcamento-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+
+    input:nth-child(3) {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 600px) {
+      grid-template-columns: 1fr;
+
+      input:nth-child(3) {
+        grid-column: span 1;
+      }
+    }
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+
+    &:focus {
+      outline: none;
+      border-color: #2ecc71;
+      box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.15);
+    }
+  }
+
+  textarea {
+    min-height: 140px;
+    resize: vertical;
+  }
+
+  .button {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #2ecc71;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: color.adjust(#2ecc71, $lightness: -7%);
+
+      transform: translateY(-2px);
+    }
+  }
+}
+
+/* RESPONSIVO EXTRA */
+@media (max-width: 500px) {
+  .orcamento {
+    padding: 4rem 0;
+  }
+
+  .orcamento-box {
+    padding: 2rem;
+  }
+}

@@ -1,0 +1,22 @@
+/* =========================
+    STRUTTA - MAIN SASS FILE
+   ========================= */
+
+@use 'abstracts/variables';
+@use 'abstracts/mixins';
+@use 'abstracts/functions';
+
+@use 'base/reset';
+@use 'base/typography';
+@use 'base/animations';
+
+@use 'layout/header';
+@use 'layout/grid';
+@use 'layout/footer';
+
+@use 'components/buttons';
+@use 'components/cards';
+@use 'components/forms';
+
+@use 'pages/home';
+@use 'pages/orcamento';

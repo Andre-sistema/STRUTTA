@@ -1,0 +1,7 @@
+@use '../abstracts/variables' as v;
+
+.container {
+  max-width: v.$container-width;
+  margin: 0 auto;
+  padding: 0 v.$spacing-md;
+}

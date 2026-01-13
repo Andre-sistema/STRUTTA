@@ -1,0 +1,13 @@
+@use '../abstracts/variables' as v;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: v.$font-primary;
+  background-color: v.$color-secondary;
+  color: v.$color-text;
+}
